@@ -1,0 +1,816 @@
+
+/*
+  Hello!
+  This is our website design file.
+  We use CSS to add colours, sizes and spaces.
+*/
+
+
+/* STEP 1: Set a size rule for all boxes. */
+
+* {
+  /* Include the inside space when measuring a box. */
+  box-sizing: border-box;
+}
+
+
+/* STEP 2: Set the basic design of our website. */
+
+body {
+
+  /* Remove the extra space around the website. */
+  margin: 0;
+
+  /* Choose the style of our letters. */
+  font-family: Arial, sans-serif;
+
+  /* Make the background dark blue. */
+  background-color: #0f172a;
+
+  /* Make the normal writing white. */
+  color: white;
+}
+
+
+/* STEP 3: Make our website fill the screen. */
+
+#root {
+
+  /* Make our website at least as tall as the screen. */
+  min-height: 100vh;
+}
+
+
+/* STEP 4: Design the main box of our website. */
+
+.app-container {
+
+  /* Make our website at least as tall as the screen. */
+  min-height: 100vh;
+
+  /* Turn on Flexbox to arrange the items. */
+  display: flex;
+
+  /* Put the items one below another. */
+  flex-direction: column;
+
+  /* Bring the items to the middle from left and right. */
+  align-items: center;
+
+  /* Leave 30 pixels of space inside the big box. */
+  padding: 30px;
+}
+
+
+/* STEP 5: Design the top part of our website. */
+
+.header {
+
+  /* Let the top part use the full available width. */
+  width: 100%;
+
+  /* Do not let the top part become wider than 1100 pixels. */
+  max-width: 1100px;
+
+  /* Put the items in one row. */
+  display: flex;
+
+  /* Put one item on the left and one on the right. */
+  justify-content: space-between;
+
+  /* Keep both items at the same height. */
+  align-items: center;
+
+  /* Leave 70 pixels of space below the top part. */
+  margin-bottom: 70px;
+}
+
+
+/* STEP 6: Design the CodeBuddy name. */
+
+.header h2 {
+
+  /* Make the name 28 pixels big. */
+  font-size: 28px;
+
+  /* Make the name sky blue. */
+  color: #38bdf8;
+
+  /* Remove the extra space around the name. */
+  margin: 0;
+}
+
+
+/* STEP 7: Design the AI label. */
+
+.header span {
+
+  /* Make the letters 16 pixels big. */
+  font-size: 16px;
+
+  /* Make the letters light grey. */
+  color: #cbd5e1;
+}
+
+
+/* STEP 8: Design the main part of our website. */
+
+.main-content {
+
+  /* Do not let this part become wider than 1100 pixels. */
+  max-width: 1100px;
+
+  /* Let this part use the full available width. */
+  width: 100%;
+
+  /* Put all the writing in the middle. */
+  text-align: center;
+
+  /* padding means empty space INSIDE a box.
+     0 means no extra space at the top or bottom.
+     10px means leave 10 pixels of space on the left and right.
+     Imagine keeping a little distance between your books and the edge of your bag. */
+  padding: 0 10px;
+}
+
+
+/* STEP 9: Design the main heading. */
+
+.main-content h1 {
+
+  /* Make the heading 48 pixels big. */
+  font-size: 48px;
+
+  /* Make the heading sky blue. */
+  color: #38bdf8;
+
+  /*adds 15px space below the heading.*/
+  margin: 0 0 15px;
+  /*gives the heading comfortable line spacing.*/
+  line-height: 1.2
+}
+
+
+/* STEP 10: Design the small line below the heading. */
+
+/* > sign means select only the paragraph (p) that is directly inside .main-content.*/
+.main-content > p {
+
+  /* Make the letters 18 pixels big. */
+  font-size: 18px;
+
+  /* Make the letters light grey. */
+  color: #cbd5e1;
+
+  /* removes extra space above the paragraph. */
+  margin-top: 0;
+
+  /* Leave 50 pixels of space below this line. */
+  margin-bottom: 50px;
+}
+
+
+/* STEP 11: Make a big box for our three small boxes. */
+
+.features {
+
+  /* Put all three small boxes in one row. */
+  display: flex;
+
+  /* Leave 25 pixels of space between the boxes. */
+  gap: 25px;
+
+  /* Let the big box use the full available width. */
+  width: 100%;
+}
+
+
+/* STEP 12: Design each small feature box. */
+
+.feature-card {
+
+  /* Give all three boxes equal space. */
+  flex: 1;
+
+  /* Make the box background a lighter blue. */
+  background-color: #1e293b;
+
+  /* Leave space inside each box. */
+  padding: 30px 20px;
+
+  /* Make sure every card is at least 180 pixels tall. */
+  /* This gives the writing inside each card enough room. */
+  min-height: 180px;
+
+  /* Make the corners round. */
+  border-radius: 12px;
+
+  /* Draw a thin line around the box. */
+  border: 1px solid #334155;
+
+  /* Make changes happen smoothly. */
+  transition: 0.3s;
+
+  /* Show a hand when someone moves the mouse over the card.
+     Imagine pointing your finger at a toy you want to pick up. */
+  cursor: pointer;
+}
+
+/*
+  ==========================================
+  STEP 13: PROFESSIONAL FEATURE CARD EFFECT
+  ==========================================
+*/
+
+/* Find a feature card when someone moves the mouse over it. */
+/* Example: When someone points at Explain My Code. */
+.feature-card:hover {
+
+  /* Move the card 6 pixels upwards. */
+  /* Example: Like slightly lifting a book from a table. */
+  transform: translateY(-6px);
+
+  /* Change the card border to bright sky blue. */
+  /* Example: Like highlighting the edge of a notebook. */
+  border-color: #38bdf8;
+
+  /* Add a soft blue shadow around the card. */
+  /* 0px = No left or right movement. */
+  /* 8px = Move the shadow slightly downwards. */
+  /* 25px = Make the shadow soft and blurry. */
+  /* rgba controls the colour and transparency. */
+  box-shadow: 0 8px 25px rgba(56, 189, 248, 0.20);
+
+  /* Show a pointing hand over the card. */
+  /* Example: Like pointing at something you can select. */
+  cursor: pointer;
+
+}
+
+/* STEP 14: Design the headings inside the boxes. */
+
+.feature-card h3 {
+
+  /* Make the headings sky blue. */
+  color: #38bdf8;
+
+  /* Make the headings 22 pixels big. */
+  font-size: 22px;
+
+  /* Make the heading letters thicker and darker-looking. */
+  /* 700 means bold letters. */
+  font-weight: 700;
+}
+
+
+/* STEP 15: Design the writing inside the boxes. */
+
+.feature-card p {
+
+  /* Make the writing light grey. */
+  color: #cbd5e1;
+
+  /* Make the letters 16 pixels big. */
+  font-size: 16px;
+
+  /* Remove extra space below the writing. */
+  margin-bottom: 0;
+
+  /* Leave comfortable space between lines of writing. */
+  /* 1.6 means the line spacing is 1.6 times the letter size. */
+  /* This makes the paragraph easier to read. */
+  line-height: 1.6;
+}
+
+/* STEP 18: Make our writing box. */
+
+
+/* STEP 19: Make our code input section wider and centred. */
+
+.code-input-section {
+
+  /* Leave space above the input area. */
+  margin-top: 50px;
+
+  /* Use the available width. */
+  width: 100%;
+
+  /* Allow the input area to become wider. */
+  /* Earlier it was 700px. Now it is 850px. */
+  max-width: 850px;
+
+  /* Keep the input area in the centre. */
+  margin-left: auto;
+  margin-right: auto;
+
+  /* Put the heading and buttons in the middle. */
+  text-align: center;
+
+}
+
+
+
+/* STEP 19: Make the box name look nice. */
+
+.code-input-section h2 {
+
+  /* Make the name sky blue. */
+  color: #38bdf8;
+
+  /* Make the name bigger. */
+  font-size: 28px;
+
+  /* Leave space below the name. */
+  margin-bottom: 20px;
+
+}
+
+
+/* STEP 20: Make the writing box look nice. */
+
+.code-input-section textarea {
+
+  /* Make the writing box use the full available width. */
+  width: 100%;
+
+  /* Make the writing box taller. */
+  min-height: 220px;
+
+  /* Leave space inside the box. */
+  padding: 18px;
+
+  /* Give the box a dark blue background. */
+  background-color: #1e293b;
+
+  /* Make the typed code white. */
+  color: white;
+
+  /* Draw a thin border around the box. */
+  border: 1px solid #334155;
+
+  /* Make the corners round. */
+  border-radius: 10px;
+
+  /* Use computer-style writing. */
+  font-family: monospace;
+
+  /* Make the letters easy to read. */
+  font-size: 16px;
+
+  /* Give each line comfortable spacing. */
+  line-height: 1.6;
+
+  /* Allow users to make the box taller. */
+  resize: vertical;
+
+  /* Remove the default browser outline. */
+  outline: none;
+
+  /* Make design changes smooth. */
+  transition: 0.3s;
+
+}
+
+/* Change the border when someone clicks the writing box. */
+.code-input-section textarea:focus {
+
+  /* Make the border sky blue. */
+  border-color: #38bdf8;
+
+  /* Add a soft blue glow. */
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.2);
+
+}
+
+/* STEP 21: Make our button look nice. */
+
+.code-input-section button {
+
+  /* Make the button blue. */
+  background-color: #38bdf8;
+
+  /* Make the button writing dark blue. */
+  color: #0f172a;
+
+  /* Make the button bigger. */
+  padding: 12px 25px;
+
+  /* Remove the extra line around the button. */
+  border: none;
+
+  /* Make the corners round. */
+  border-radius: 8px;
+
+  /* Make the writing bigger. */
+  font-size: 16px;
+
+  /* Make the writing bold. */
+  font-weight: bold;
+
+  /* Show a hand when the mouse comes over the button. */
+  cursor: pointer;
+
+  /* Make changes smooth. */
+  transition: 0.3s;
+
+  /* Leave some space between the buttons. */
+  /* Example: Keep a little distance between three books. */
+  margin: 6px;
+
+  /* Give every button at least 140 pixels of width. */
+  /* Example: Make sure every notebook has enough width. */
+  min-width: 140px;
+
+  /* Keep the button writing in the centre. */
+  /* Example: Keep the title in the middle of a notebook. */
+  text-align: center;
+
+
+}
+
+/* When the mouse touches the button... */
+.code-input-section button:hover {
+
+  /* Make the button a little darker blue. */
+  background-color: #0ea5e9;
+
+} 
+
+/* Find only the button with the clear-button name. */
+.code-input-section button.clear-button {
+
+  /* Give the Clear button a dark grey background. */
+  /* Example: Like a dark grey school notebook. */
+  background-color: #334155;
+
+  /* Make the button writing white. */
+  /* Example: Write with a white pen on dark paper. */
+  color: white;
+
+  /* Draw a thin grey line around the button. */
+  /* Example: Like drawing a border around a notebook. */
+  border: 1px solid #64748b;
+
+}
+
+/* Change the Clear button when the mouse moves over it. */
+.code-input-section button.clear-button:hover {
+
+  /* Make the background slightly lighter. */
+  /* Example: Like turning up the brightness of a screen. */
+  background-color: #475569;
+
+}
+
+/* When someone clicks the button...
+:active = Do something while someone is pressing the button. */
+.code-input-section button:active {
+
+  /* Make the button look slightly smaller. */
+  transform: scale(0.98);
+
+}
+
+
+
+
+/* STEP 16: Change the design for small screens. */
+
+/* If the screen width is 700 pixels or less, use the CSS rules written inside these brackets. */
+@media (max-width: 700px) {
+
+  /* This is the box that holds all three feature cards.*/
+  .features {
+     /* Put the three boxes one below another. */
+    flex-direction: column;
+     /* Leave 20 pixels of empty space
+     between one card and the next card. */
+    gap: 20px;
+  }
+
+  /* Find the big box containing all three feature cards. */
+  /* Find each individual card inside that big box. */
+    .features .feature-card {
+
+  /* Make each card take the full available width. */
+  /* 100% means use all the available space. */
+    width: 100%;
+
+  /* Keep the padding and border inside the card's width. */
+  /* This prevents the card from becoming too wide. */
+    box-sizing: border-box;
+  }
+
+  /* Make the main heading smaller. */
+  .main-content h1 {
+    font-size: 32px;
+  }
+
+  /* Leave less space around the website. */
+  .app-container {
+    padding: 20px;
+  }
+
+  /* Leave less space below the top part. */
+  .header {
+    /* Put the CodeBuddy name and AI label one below another.
+       Imagine keeping two books on top of each other instead of side by side. */
+    flex-direction: column;
+
+    /* Keep both items in the middle. */
+    align-items: center;
+
+    /* Leave 15 pixels of space between the two items. */
+    gap: 15px;
+
+    /* Leave 45 pixels of space below the header. */
+    margin-bottom: 45px;
+  }
+}
+/* Make a box for CodeBuddy's answer. */
+.result-box {
+
+  /* Give the answer box some space inside. */
+  padding: 20px;
+
+  /* Give it a dark background. */
+  background-color: #1e293b;
+
+  /* Make the corners round. */
+  border-radius: 10px;
+
+  /* Leave some space above the answer box. */
+  margin-top: 20px;
+
+  /* Keep the answer text on the left. */
+  text-align: left;
+
+}
+
+
+/*
+  ==========================================
+  STEP 21: IMPROVE GEMINI'S ANSWER DISPLAY
+  ==========================================
+
+  This section makes Gemini's answers
+  look clean and easy to read.
+
+  Example:
+  Imagine a teacher writing notes in a notebook.
+  Headings, code and explanations should
+  all look different and organised.
+*/
+
+
+/* ==========================================
+   PART 1: DESIGN GEMINI'S HEADINGS
+   ========================================== */
+
+/* Find all headings inside our result box. */
+.result-box h1,
+.result-box h2,
+.result-box h3 {
+
+  /* Make the headings sky blue. */
+  /* Example: Write the chapter name using a blue pen. */
+  color: #38bdf8;
+
+  /* Leave 20 pixels of space above each heading. */
+  /* Example: Leave some space before starting a new chapter. */
+  margin-top: 20px;
+
+}
+
+
+/* ==========================================
+   PART 2: DESIGN NORMAL PARAGRAPHS
+   ========================================== */
+
+/* Find normal paragraphs inside our result box. */
+.result-box p {
+
+  /* Make the writing light grey. */
+  /* Example: Use a soft colour for normal notebook writing. */
+  color: #cbd5e1;
+
+  /* Give comfortable space between lines. */
+  /* Example: Don't write every sentence too close together. */
+  line-height: 1.7;
+
+}
+
+
+/* ==========================================
+   PART 3: DESIGN COMPLETE CODE BLOCKS
+   ========================================== */
+
+
+/*
+  ==========================================
+  FIX: MAKE THE CODE BOX DARK
+  ==========================================
+*/
+
+/* Find the complete code box inside the result area. */
+.result-box pre {
+
+  /* Give the code box a dark blue background. */
+  /* Example: Write code on a dark notebook page. */
+  background-color: #0f172a;
+
+  /* Leave 15 pixels of space inside the box. */
+  /* Example: Don't write too close to the notebook edges. */
+  padding: 15px;
+
+  /* Make the corners round. */
+  /* Example: Like a notebook with rounded corners. */
+  border-radius: 8px;
+
+  /* Allow long code lines to scroll sideways. */
+  /* Example: Move the page sideways to read long writing. */
+  overflow-x: auto;
+
+  /* Remove the white background from the code box. */
+  /* Example: Don't put a white sheet inside our dark notebook. */
+  color: #cbd5e1;
+
+}
+
+
+/* ==========================================
+   PART 4: DESIGN THE CODE LETTERS
+   ========================================== */
+
+/* Find the actual code written inside the code blocks. */
+.result-box code {
+
+  /* Use computer-style letters. */
+  /* Example: Like the writing used in a programming book. */
+  font-family: monospace;
+
+  /* Make the code letters light blue. */
+  /* Example: Highlight important code using a blue pen. */
+  color: #7dd3fc;
+
+  /* Make the code letters 14 pixels big. */
+  /* Example: Keep the writing a comfortable reading size. */
+  font-size: 14px;
+
+}
+
+
+/* ==========================================
+   PART 5: DESIGN BULLET AND NUMBERED LISTS
+   ========================================== */
+
+/* Find list items inside our result box. */
+.result-box li {
+
+  /* Leave comfortable space between lines. */
+  /* Example: Leave space between different homework points. */
+  line-height: 1.8;
+
+  /* Make the list writing light grey. */
+  /* Example: Use a soft colour for normal notes. */
+  color: #cbd5e1;
+
+}
+
+
+/*
+  ==========================================
+  STEP 21: FINAL CODE BACKGROUND FIX
+  ==========================================
+*/
+
+/* Select the code box and the code inside it. */
+.result-box pre,
+.result-box pre code {
+
+  /* Force both backgrounds to become dark blue. */
+  /* Example: Even if someone puts a white sheet inside,
+     we want the entire area to look like a dark notebook. */
+  background-color: #0f172a !important;
+
+  /* Make the code letters light blue. */
+  /* Example: Write using a light blue pen on dark paper. */
+  color: #7dd3fc !important;
+
+}
+
+/* Adjust the actual code area. */
+.result-box pre code {
+
+  /* Make the code take the full available width. */
+  /* Example: Give our writing the full notebook page. */
+  display: block;
+
+}
+
+
+/*
+  ==========================================
+  STEP 22: DESIGN THE LOADING MESSAGE
+  ==========================================
+*/
+
+/* Find the loading message inside our website. */
+.loading-message {
+
+  /* Make the message sky blue. */
+  /* Example: Use a blue pen for important information. */
+  color: #38bdf8;
+
+  /* Make the message slightly bigger. */
+  /* Example: Write an important notice in bigger letters. */
+  font-size: 16px;
+
+  /* Make the message bold. */
+  /* Example: Write the heading in thick letters. */
+  font-weight: bold;
+
+  /* Leave 15 pixels of space around the message. */
+  /* Example: Don't keep the notice too close to other writing. */
+  margin: 15px 0;
+
+}
+
+
+/*
+  ==========================================
+  STEP 23: IMPROVE LANGUAGE DROPDOWN
+  ==========================================
+*/
+
+
+/* Find the language dropdown inside our main website area. */
+/* Example: Find the box where Java, Python and C are selected. */
+.main-content select {
+
+  /* Give the dropdown a dark blue background. */
+  /* Example: Like the dark blue background of our feature cards. */
+  background-color: #1e293b;
+
+  /* Make the selected language letters white. */
+  /* Example: Like writing with a white pen on dark paper. */
+  color: white;
+
+  /* Draw a thin sky-blue border around the dropdown. */
+  /* Example: Like drawing a blue boundary around a notebook. */
+  border: 1px solid #38bdf8;
+
+  /* Leave 10 pixels of space at the top and bottom. */
+  /* Leave 14 pixels of space on the left and right. */
+  /* Example: Don't keep the writing too close to the box edges. */
+  padding: 10px 14px;
+
+  /* Make the four corners slightly round. */
+  /* Example: Like a notebook with rounded corners. */
+  border-radius: 8px;
+
+  /* Make the language letters 15 pixels big. */
+  /* Example: Like normal readable notebook writing. */
+  font-size: 15px;
+
+  /* Show a pointing hand when the mouse moves over it. */
+  /* Example: Like pointing your finger at something you can select. */
+  cursor: pointer;
+
+  /* Make design changes happen smoothly. */
+  /* Example: Instead of changing suddenly, the design changes gently. */
+  transition: 0.3s;
+
+}
+
+
+/* Find the dropdown when someone clicks or selects it. */
+/* Example: When someone clicks the language selection box. */
+.main-content select:focus {
+
+  /* Remove the browser's default outline. */
+  /* Example: Remove the extra border that the browser adds automatically. */
+  outline: none;
+
+  /* Add a soft blue glow around the dropdown. */
+  /* Example: Like a small blue light around a button. */
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.3);
+
+}
+
+
+/* Find the individual language options inside the dropdown. */
+/* Example: Find Java, Python and C in the opened list. */
+.main-content select option {
+
+  /* Give the language options a dark blue background. */
+  /* Example: Like the dark background of our website. */
+  background-color: #1e293b;
+
+  /* Make the language names white. */
+  /* Example: White writing on a dark blue notebook. */
+  color: white;
+
+}
+
+
