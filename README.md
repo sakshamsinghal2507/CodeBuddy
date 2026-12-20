@@ -2,6 +2,20 @@
 
 CodeBuddy is an AI-powered coding assistant designed to help beginner programmers understand code, identify programming errors, and generate simple code in different programming languages.
 
+## Live Demo
+
+**Frontend:** https://codebuddy-frontend-s6lk.onrender.com
+
+**Backend:** https://codebuddy-backend-3dpq.onrender.com
+
+## Screenshots
+
+### CodeBuddy Homepage
+![CodeBuddy Homepage](screenshots/homepage.png)
+
+### AI Generated Output
+![CodeBuddy AI Output](screenshots/ai-output.png)
+
 ## Features
 
 - **Explain My Code:** Explains submitted code in simple, beginner-friendly language.
@@ -59,7 +73,7 @@ CodeBuddy/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/sakshamsinghal2507/CodeBuddy.git
 ```
 
 ### 2. Install frontend dependencies
@@ -108,4 +122,9 @@ npm run dev
 
 ## Author
 
-Developed as a B.Tech academic project.
+**Saksham Singhal**
+
+B.Tech – Information Technology
+
+- GitHub: https://github.com/sakshamsinghal2507
+- LinkedIn: https://www.linkedin.com/in/saksham-singhal-6289921b7/
