@@ -14,6 +14,10 @@ import ReactMarkdown from 'react-markdown'
 // Bring our design file here.
 import './App.css'
 
+// Store the backend address in one place.
+// Example: Keep the restaurant's address in one notebook.
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
+
 
 // Make our website.
 function App() {
@@ -79,7 +83,7 @@ function App() {
 
       // Send the user's code to our backend.
       // Example: Give homework to the teacher.
-      const response = await fetch("http://localhost:5000/explain", {
+      const response = await fetch(`${API_URL}/explain`, {
 
         // POST means we are sending information.
         method: "POST",
@@ -167,9 +171,9 @@ function App() {
       // Example: A teacher starts checking the student's homework.
       setIsLoading(true)
 
-      // Send our code to the Find Errors API.
-      // Example: Give homework to the teacher.
-      const response = await fetch("http://localhost:5000/find-errors", {
+      // Send the user's code to the backend's Find Errors feature.
+      // Example: Give your homework to a teacher to find mistakes.
+      const response = await fetch(`${API_URL}/find-errors`, {
 
         // POST means we are sending information.
         method: "POST",
@@ -272,9 +276,9 @@ function App() {
       // Example: A restaurant starts preparing a customer's order.
       setIsLoading(true)
 
-      // Send the user's request to our backend.
-      // Example: Give the teacher the student's question.
-      const response = await fetch("http://localhost:5000/generate-code", {
+      // Send the user's request to the backend's Generate Code feature.
+      // Example: Ask a teacher to write a sample homework solution.
+      const response = await fetch(`${API_URL}/generate-code`, {
 
         // POST means we are sending information.
         // Example: Sending a letter to someone.
